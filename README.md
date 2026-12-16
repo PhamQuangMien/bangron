@@ -5,7 +5,7 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 
 **[Tải bản mới nhất](https://github.com/PhamQuangMien/bangron/releases/latest)**
 
-- Phiên bản: **1.0.0** (versionCode 1)
+- Phiên bản: **1.0.1** (versionCode 2)
 - Dung lượng: **18,3 MB** · ABI **arm64-v8a**
 - Yêu cầu: Android **7.0** trở lên
 
@@ -14,6 +14,7 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 - **Chụp nhanh băng rôn**: camera chiếm 2/3 màn hình; ảnh gửi lên được đóng dấu
   GPS, ngày giờ và mã bản ghi.
 - **Đơn vị thực hiện**: Doanh nghiệp / Phường-Xã / Sở-Ban-Ngành.
+- **Trạng thái**: Không phép / Có phép, gửi kèm bản ghi để máy chủ phân loại.
 - **Tự lấy vị trí**: tọa độ GPS và tuyến đường/phường, xã theo vị trí hiện tại;
   có thể chỉnh tay trước khi lưu.
 - **Bản ghi theo tuyến đường**: chọn tuyến, mở bản ghi có sẵn, chụp ảnh, nhập
@@ -25,9 +26,8 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 
 1. Tải APK từ trang Releases.
 2. Cho phép cài ứng dụng ngoài Google Play nếu máy hỏi.
-3. Mở app, nhập **địa chỉ máy chủ**, tên đăng nhập và mật khẩu do quản trị cấp.
-   - Emulator: `http://10.0.2.2/bangron/api/v1`
-   - Máy thật: IP LAN của máy chủ hoặc tên miền HTTPS.
+3. Mở app, nhập tên đăng nhập và mật khẩu do quản trị cấp. Địa chỉ máy chủ đã
+   được cấu hình sẵn trong ứng dụng.
 
 ## Cập nhật phiên bản
 

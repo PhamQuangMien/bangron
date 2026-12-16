@@ -1,11 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 2,
+  "versionName": "1.0.1",
   "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.0-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.0-arm64-v8a.apk",
-  "sha256": "768f1580974359c96d7209faf568537b080e1824b238ce0fc0838c3126c00647",
+  "artifactName": "bangron-1.0.1-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.1-arm64-v8a.apk",
+  "sha256": "045ad04e105a1513baf03b2c0c0f6dd7de0e6b807fa89dfa4cce9ad38815b257",
   "minSupportedVersionCode": 1,
-  "changelog": "Bản đầu tiên của app hiện trường Băng Rôn TP.HCM:\n- Chụp nhanh băng rôn, ảnh được đóng dấu GPS, thời gian và mã bản ghi.\n- Chọn Đơn vị thực hiện: Doanh nghiệp, Phường/Xã, Sở/Ban/Ngành.\n- Tự lấy tọa độ GPS và tuyến đường/phường, xã theo vị trí.\n- Chọn bản ghi theo tuyến đường, chụp ảnh và gửi nội dung cập nhật hiện trường.\n- Kiểm tra cập nhật phiên bản qua GitHub.",
-  "publishedAt": "2026-12-16T16:05:53+07:00"
+  "changelog": "Bản 1.0.1:\n- Cố định địa chỉ máy chủ 10.188.80.19; bỏ ô nhập địa chỉ máy chủ ở màn hình đăng nhập.\n- Chụp nhanh: thu nhỏ camera một chút, bổ sung hàng Trạng thái (Không phép / Có phép).\n- Bản ghi tạo từ app gửi kèm trạng thái phép để máy chủ phân loại.",
+  "publishedAt": "2026-12-16T16:46:00+07:00"
 }
