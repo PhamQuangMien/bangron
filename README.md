@@ -1,0 +1,50 @@
+# Băng Rôn TP.HCM — App hiện trường Android
+
+Ứng dụng dành cho nhân viên hiện trường quản lý băng rôn trên địa bàn TP.HCM:
+chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện trường theo tuyến đường.
+
+**[Tải bản mới nhất](https://github.com/PhamQuangMien/bangron/releases/latest)**
+
+- Phiên bản: **1.0.0** (versionCode 1)
+- Dung lượng: **18,3 MB** · ABI **arm64-v8a**
+- Yêu cầu: Android **7.0** trở lên
+
+## Chức năng chính
+
+- **Chụp nhanh băng rôn**: camera chiếm 2/3 màn hình; ảnh gửi lên được đóng dấu
+  GPS, ngày giờ và mã bản ghi.
+- **Đơn vị thực hiện**: Doanh nghiệp / Phường-Xã / Sở-Ban-Ngành.
+- **Tự lấy vị trí**: tọa độ GPS và tuyến đường/phường, xã theo vị trí hiện tại;
+  có thể chỉnh tay trước khi lưu.
+- **Bản ghi theo tuyến đường**: chọn tuyến, mở bản ghi có sẵn, chụp ảnh, nhập
+  nội dung và gửi cập nhật cho quản trị/giám sát.
+- **Kiểm tra cập nhật** ngay trên màn hình đăng nhập, xác thực qua `update.json`
+  của kho này.
+
+## Cài đặt
+
+1. Tải APK từ trang Releases.
+2. Cho phép cài ứng dụng ngoài Google Play nếu máy hỏi.
+3. Mở app, nhập **địa chỉ máy chủ**, tên đăng nhập và mật khẩu do quản trị cấp.
+   - Emulator: `http://10.0.2.2/bangron/api/v1`
+   - Máy thật: IP LAN của máy chủ hoặc tên miền HTTPS.
+
+## Cập nhật phiên bản
+
+App đọc `update.json` tại kho này và chỉ chấp nhận APK thuộc
+`github.com/PhamQuangMien/bangron`. Khi có bản mới, mở màn hình đăng nhập và bấm
+**Kiểm tra cập nhật phiên bản**.
+
+## Quyền riêng tư
+
+- App chỉ dùng **camera** và **vị trí** khi bạn chụp ảnh/ghi nhận hiện trường.
+- Ảnh, tọa độ, ghi chú và tài khoản được gửi tới **máy chủ do quản trị dự án
+  cấu hình**, không gửi tới dịch vụ quảng cáo hay bên thứ ba.
+- Phiên đăng nhập được lưu cục bộ trên máy. App không thu thập số điện thoại,
+  danh bạ, tin nhắn hay lịch sử duyệt web.
+- Kiểm tra cập nhật chỉ tải `update.json` từ GitHub.
+
+## Phạm vi kho
+
+Kho này chỉ chứa `README.md` và `update.json`. **Mã nguồn, khóa ký ứng dụng và
+tài liệu nội bộ không được công bố.** APK được đính kèm trong mục Releases.

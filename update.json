@@ -1,0 +1,11 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "packageId": "vn.tphcm.bangron",
+  "artifactName": "bangron-1.0.0-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.0-arm64-v8a.apk",
+  "sha256": "768f1580974359c96d7209faf568537b080e1824b238ce0fc0838c3126c00647",
+  "minSupportedVersionCode": 1,
+  "changelog": "Bản đầu tiên của app hiện trường Băng Rôn TP.HCM:\n- Chụp nhanh băng rôn, ảnh được đóng dấu GPS, thời gian và mã bản ghi.\n- Chọn Đơn vị thực hiện: Doanh nghiệp, Phường/Xã, Sở/Ban/Ngành.\n- Tự lấy tọa độ GPS và tuyến đường/phường, xã theo vị trí.\n- Chọn bản ghi theo tuyến đường, chụp ảnh và gửi nội dung cập nhật hiện trường.\n- Kiểm tra cập nhật phiên bản qua GitHub.",
+  "publishedAt": "2026-12-16T16:05:53+07:00"
+}
