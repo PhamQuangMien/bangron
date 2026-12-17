@@ -1,11 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.1-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.1-arm64-v8a.apk",
-  "sha256": "045ad04e105a1513baf03b2c0c0f6dd7de0e6b807fa89dfa4cce9ad38815b257",
+  "artifactName": "bangron-1.0.2-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.2-arm64-v8a.apk",
+  "sha256": "9b9eb1203ddb2177b90b59088d8779764ce3d5e0ce8a001c6cbdc69bfa47cdae",
   "minSupportedVersionCode": 1,
-  "changelog": "Bản 1.0.1:\n- Cố định địa chỉ máy chủ 10.188.80.19; bỏ ô nhập địa chỉ máy chủ ở màn hình đăng nhập.\n- Chụp nhanh: thu nhỏ camera một chút, bổ sung hàng Trạng thái (Không phép / Có phép).\n- Bản ghi tạo từ app gửi kèm trạng thái phép để máy chủ phân loại.",
-  "publishedAt": "2026-12-16T16:46:00+07:00"
+  "changelog": "Bản 1.0.2:\n- Đổi tên ứng dụng thành Băng rôn HIMC và icon mới.\n- Thêm mục Quản trị trên thanh điều hướng cho Quản trị/Giám sát.\n- Ảnh chụp được đóng dấu GPS, thời gian ngay trên ảnh đã lưu.\n- Thêm trường Số lượng (toàn tuyến hoặc 20,30 tấm) thay ô tọa độ.\n- Dùng được khi mất mạng: lưu tạm bản ghi/cập nhật và tự đồng bộ khi có mạng.\n- Tải và cài cập nhật ngay trong ứng dụng, kiểm tra SHA-256.\n- Giảm dung lượng ảnh (tối đa 1280 px, khoảng 150 KB) để tiết kiệm lưu trữ.",
+  "publishedAt": "2026-12-17T09:56:44+07:00"
 }
