@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.4-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.4-arm64-v8a.apk",
-  "sha256": "56d65e9c3ab8e0f02fe2dfad7fa15e33c6405d61b6abb6470b5dfc69f01e18aa",
+  "artifactName": "bangron-1.0.5-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.5-arm64-v8a.apk",
+  "sha256": "46af9faa24bfa42054b430cc56f31c548f24b3a9330d32c1540eecedb574852c",
   "minSupportedVersionCode": 1,
-  "changelog": "Bản 1.0.4:\n- Bản ghi theo tuyến: tự chọn tuyến gần vị trí điện thoại nhất, hiện tên tài khoản liên quan.\n- Bấm bản ghi mở thẻ xem nhanh kèm ảnh; nút Cập nhật xử lý nằm trong thẻ.\n- Đăng nhập: tùy chọn Lưu tài khoản và Đăng nhập nhanh (lưu mã hóa trên máy).\n- Cải thiện luồng cài cập nhật: APK để ở bộ nhớ tạm, đưa ứng dụng ra sau khi mở trình cài đặt.",
-  "publishedAt": "2026-12-17T13:35:14+07:00"
+  "changelog": "Bản 1.0.5:\n- Bản ghi theo tuyến: ưu tiên bản ghi có yêu cầu tháo gỡ, sau đó sắp theo khoảng cách gần vị trí điện thoại nhất.\n- Bản ghi có yêu cầu tháo gỡ hiện nhãn đỏ “Tháo gỡ” trong danh sách, xem nhanh và màn hình cập nhật hiện trường.\n- Hiển thị ghi chú của bản ghi phía trên tuyến đường khi xem nhanh và cập nhật hiện trường.\n- Giữ nguyên đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
+  "publishedAt": "2026-12-18T09:58:41+07:00"
 }

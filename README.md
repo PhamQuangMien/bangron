@@ -5,8 +5,8 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 
 **[Tải bản mới nhất](https://github.com/PhamQuangMien/bangron/releases/latest)**
 
-- Phiên bản: **1.0.1** (versionCode 2)
-- Dung lượng: **18,3 MB** · ABI **arm64-v8a**
+- Phiên bản: **1.0.5** (versionCode 6)
+- Dung lượng: **18,72 MB** · ABI **arm64-v8a**
 - Yêu cầu: Android **7.0** trở lên
 
 ## Chức năng chính
@@ -17,10 +17,15 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 - **Trạng thái**: Không phép / Có phép, gửi kèm bản ghi để máy chủ phân loại.
 - **Tự lấy vị trí**: tọa độ GPS và tuyến đường/phường, xã theo vị trí hiện tại;
   có thể chỉnh tay trước khi lưu.
-- **Bản ghi theo tuyến đường**: chọn tuyến, mở bản ghi có sẵn, chụp ảnh, nhập
-  nội dung và gửi cập nhật cho quản trị/giám sát.
-- **Kiểm tra cập nhật** ngay trên màn hình đăng nhập, xác thực qua `update.json`
-  của kho này.
+- **Bản ghi theo tuyến đường**: tự chọn tuyến gần vị trí điện thoại nhất; **ưu
+  tiên bản ghi có yêu cầu tháo gỡ** (nhãn đỏ **Tháo gỡ**), sau đó sắp theo
+  khoảng cách gần nhất. Mở bản ghi để xem nhanh, chụp ảnh, nhập nội dung và gửi
+  cập nhật cho quản trị/giám sát.
+- **Ghi chú bản ghi** hiển thị phía trên tuyến đường trong xem nhanh và màn hình
+  cập nhật hiện trường.
+- **Dùng được khi mất mạng**: danh sách tuyến/bản ghi được lưu sẵn; thao tác mới
+  được xếp hàng và tự đồng bộ khi có mạng.
+- **Kiểm tra cập nhật** ngay trong app, xác thực qua `update.json` của kho này.
 
 ## Cài đặt
 
@@ -32,8 +37,8 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 ## Cập nhật phiên bản
 
 App đọc `update.json` tại kho này và chỉ chấp nhận APK thuộc
-`github.com/PhamQuangMien/bangron`. Khi có bản mới, mở màn hình đăng nhập và bấm
-**Kiểm tra cập nhật phiên bản**.
+`github.com/PhamQuangMien/bangron`. Khi có bản mới, mở màn hình đăng nhập hoặc
+mục Tài khoản và bấm **Kiểm tra cập nhật phiên bản**.
 
 ## Quyền riêng tư
 
