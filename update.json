@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.6-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.6-arm64-v8a.apk",
-  "sha256": "c16237eb7ad14eb1a17eb0ab77d550b1986312c869ed4dc273599771253f05af",
+  "artifactName": "bangron-1.0.7-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.7-arm64-v8a.apk",
+  "sha256": "48f2d48e1145f604cd915f62d1090cbb3d1879816833048aec180fde9d2a30ad",
   "minSupportedVersionCode": 1,
-  "changelog": "Bản 1.0.6:\n- Chuyển máy chủ mặc định sang https://bangron.22web.org/api/v1.\n- Tự giải thử thách chống bot của hosting 22web để đăng nhập và gọi API ổn định.\n- Giữ nguyên đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
-  "publishedAt": "2026-12-18T14:30:00+07:00"
+  "changelog": "Bản 1.0.7:\n- Cập nhật icon ứng dụng theo logo mới.\n- Thời gian cập nhật hiện trường dùng GMT+7 khi máy chủ đã cập nhật bản web mới.\n- Giữ nguyên đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
+  "publishedAt": "2026-12-18T14:52:00+07:00"
 }
