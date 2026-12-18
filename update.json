@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.7-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.7-arm64-v8a.apk",
-  "sha256": "48f2d48e1145f604cd915f62d1090cbb3d1879816833048aec180fde9d2a30ad",
+  "artifactName": "bangron-1.0.8-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.8-arm64-v8a.apk",
+  "sha256": "0a40737473dc6155b9d85556eeb4f98c459dd276df7c77ba34215e624864826f",
   "minSupportedVersionCode": 1,
-  "changelog": "Bản 1.0.7:\n- Cập nhật icon ứng dụng theo logo mới.\n- Thời gian cập nhật hiện trường dùng GMT+7 khi máy chủ đã cập nhật bản web mới.\n- Giữ nguyên đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
-  "publishedAt": "2026-12-18T14:52:00+07:00"
+  "changelog": "Bản 1.0.8:\n- Đổi tên mục Bản ghi thành Xử lý; tiêu đề Xử lý băng rôn theo tuyến.\n- Thêm nút định vị bên phải ô tuyến đường/phường, xã trong Chụp nhanh; bấm để lấy lại GPS và tự cập nhật địa chỉ.\n- Giữ nguyên icon mới, đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
+  "publishedAt": "2026-12-18T15:05:00+07:00"
 }

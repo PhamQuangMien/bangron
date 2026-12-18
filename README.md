@@ -5,7 +5,7 @@ chụp ảnh nhanh, ghi nhận tọa độ và cập nhật thông tin hiện tr
 
 **[Tải bản mới nhất](https://github.com/PhamQuangMien/bangron/releases/latest)**
 
-- Phiên bản: **1.0.7** (versionCode 8)
+- Phiên bản: **1.0.8** (versionCode 9)
 - Dung lượng: **19,04 MB** · ABI **arm64-v8a**
 - Yêu cầu: Android **7.0** trở lên
 
