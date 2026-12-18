@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.5-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.5-arm64-v8a.apk",
-  "sha256": "46af9faa24bfa42054b430cc56f31c548f24b3a9330d32c1540eecedb574852c",
+  "artifactName": "bangron-1.0.6-arm64-v8a.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.6-arm64-v8a.apk",
+  "sha256": "c16237eb7ad14eb1a17eb0ab77d550b1986312c869ed4dc273599771253f05af",
   "minSupportedVersionCode": 1,
-  "changelog": "Bản 1.0.5:\n- Bản ghi theo tuyến: ưu tiên bản ghi có yêu cầu tháo gỡ, sau đó sắp theo khoảng cách gần vị trí điện thoại nhất.\n- Bản ghi có yêu cầu tháo gỡ hiện nhãn đỏ “Tháo gỡ” trong danh sách, xem nhanh và màn hình cập nhật hiện trường.\n- Hiển thị ghi chú của bản ghi phía trên tuyến đường khi xem nhanh và cập nhật hiện trường.\n- Giữ nguyên đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
-  "publishedAt": "2026-12-18T09:58:41+07:00"
+  "changelog": "Bản 1.0.6:\n- Chuyển máy chủ mặc định sang https://bangron.22web.org/api/v1.\n- Tự giải thử thách chống bot của hosting 22web để đăng nhập và gọi API ổn định.\n- Giữ nguyên đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
+  "publishedAt": "2026-12-18T14:30:00+07:00"
 }
