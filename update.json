@@ -1,11 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "packageId": "vn.tphcm.bangron",
-  "artifactName": "bangron-1.0.8-arm64-v8a.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.8-arm64-v8a.apk",
-  "sha256": "0a40737473dc6155b9d85556eeb4f98c459dd276df7c77ba34215e624864826f",
-  "minSupportedVersionCode": 1,
-  "changelog": "Bản 1.0.8:\n- Đổi tên mục Bản ghi thành Xử lý; tiêu đề Xử lý băng rôn theo tuyến.\n- Thêm nút định vị bên phải ô tuyến đường/phường, xã trong Chụp nhanh; bấm để lấy lại GPS và tự cập nhật địa chỉ.\n- Giữ nguyên icon mới, đăng nhập, hàng đợi ngoại tuyến và cập nhật trong app.",
-  "publishedAt": "2026-12-18T15:05:00+07:00"
+    "versionCode":  10,
+    "versionName":  "1.0.9",
+    "packageId":  "vn.tphcm.bangron",
+    "artifactName":  "bangron-1.0.9-arm64-v8a.apk",
+    "apkUrl":  "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.9-arm64-v8a.apk",
+    "sha256":  "9a4ce245a0c54fc4e708c5d09a092fe187f079b736a5c34c318815431ab0831e",
+    "minSupportedVersionCode":  1,
+    "changelog":  "Bản 1.0.9:\n- Chụp nhanh: thêm ô Nội dung dưới Đơn vị thực hiện.\n- Chụp nhanh: Số lượng thu còn nửa trái, cụm Không phép/Có phép ở nửa phải.\n- Chụp nhanh: tách Tên đường và Phường/Xã thành 2 ô, nút định vị ở giữa; vẫn tự điền theo GPS.\n- Chụp nhanh: bỏ nút chụp trên camera; nút \"Chụp ảnh để lưu\" chụp và gửi bản ghi luôn.\n- Xử lý: bỏ mã bản ghi; hiện \"Có yêu cầu tháo gỡ\" tại vị trí cũ nếu có.\n- Xử lý: hiện nội dung (ghi chú) của bản ghi phía trên tuyến đường.",
+    "publishedAt":  "2026-12-21T08:24:11.2364984+07:00"
 }
