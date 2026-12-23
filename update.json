@@ -1,0 +1,11 @@
+{
+    "versionCode":  13,
+    "versionName":  "1.0.12",
+    "packageId":  "vn.tphcm.bangron",
+    "artifactName":  "bangron-1.0.12-arm64-v8a.apk",
+    "apkUrl":  "https://github.com/PhamQuangMien/bangron/releases/latest/download/bangron-1.0.12-arm64-v8a.apk",
+    "sha256":  "0ed11e92119362f27486b943514ac5bede1a35e2246720c15f22fab569158d47",
+    "minSupportedVersionCode":  1,
+    "changelog":  "Bản 1.0.12:\n- Bản ghi có giấy phép chưa đến ngày ban hành hiển thị \"Chờ ban hành\".\n- Ảnh từ app không còn bị đóng dấu 2 lớp; bỏ mã bản ghi trên ảnh.\n- Giữ nguyên các chức năng khác.",
+    "publishedAt":  "2026-12-23T14:20:00+07:00"
+}
